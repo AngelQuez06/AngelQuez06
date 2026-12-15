@@ -1,8 +1,8 @@
-<h1 align="center"> Hi, I'm Angel 👋</h1>
+<h1 align="center">Hi, I'm Angel Quezada 👋</h1>
 
 <h3 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=F7DF1E&center=true&vCenter=true&width=750&lines=Cybernetics+%26+Systems+Engineering+Student;Deep+diving+into+Algorithms+%26+Systems+Architecture;Backend+Developer;" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Cybernetics+%26+Computer+Systems+Engineering;Algorithms%2C+Backend+Systems+%26+Scientific+Computing;ICPC+%26+IEEExtreme+Competitor;" alt="Typing SVG" />
   </a>
 </h3>
 
@@ -10,159 +10,105 @@
   <img src="https://komarev.com/ghpvc/?username=AngelQuez06&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
+## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="42px" alt="About Me" /></picture> About Me
 
-<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
+<picture>
+  <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="240px" alt="Developer Coding" />
+</picture>
 
-- I am an undergraduate student in **Cybernetics and Computer Systems Engineering** at **Universidad La Salle**.
-- Currently focusing on backend development, software architecture, and algorithms.
-- Passionate about building client-server systems, database persistence, and low-level computer architecture.
-- Active training in Data Structures and Algorithms (DSA) and problem-solving.
-- Competed in official **ICPC** Regional Contests representing Universidad La Salle.
-- Competed in the **IEEExtreme** 24-Hour global programming challenge.
-- Always open to learning new complex systems and collaborating on core backend projects.
+- Undergraduate student in **Cybernetics and Computer Systems Engineering** at **Universidad La Salle** (Mexico City).
+- Focused on **backend systems architecture, polyglot persistence, numerical simulation, and algorithmic problem-solving**.
+- Competed in official **ICPC** Regional Contests representing Universidad La Salle and the **IEEExtreme** 24-Hour Global Programming Challenge.
+- Experienced building end-to-end systems—from low-level digital processor design (Logisim) and parallel C++/OpenMP solvers to multi-database web platforms (Oracle + Neo4j) and quantum-classical ML prototypes.
 
----
+<br clear="right"/>
 
-## My Competitive Programming & Contest Profiles
+
+
+## 🏆 Competitive Programming
 
 <p align="center">
-  <!-- Codeforces -->
   <a href="https://codeforces.com/profile/AngelQuez" target="_blank">
-    <img src="https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/50/000000/external-codeforces-programming-competitions-and-contests-programming-community-logo-shadow-tal-revivo.png" alt="Codeforces"/>
+    <img src="https://img.shields.io/badge/Codeforces-AngelQuez-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
   </a>
-  &emsp;
-  <!-- LeetCode -->
+  &nbsp;
   <a href="https://leetcode.com/angelquez06/" target="_blank">
-    <img src="https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/50/000000/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-shadow-tal-revivo.png" alt="LeetCode"/>
+    <img src="https://img.shields.io/badge/LeetCode-angelquez06-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
-  &emsp;
-  <!-- ICPC Global ID -->
+  &nbsp;
   <a href="https://icpc.global/ICPCID/PFYX2E8QUG18" target="_blank">
-    <img src="https://i.ibb.co/6J0r7rW/Daco-5610880.png" alt="ICPC Global" width="50px" />
+    <img src="https://img.shields.io/badge/ICPC_Global-PFYX2E8QUG18-005596?style=for-the-badge&logo=icpc&logoColor=white" alt="ICPC Global ID" />
   </a>
 </p>
+&nbsp;
 
----
+## 🛠️ Tech Stack
 
-## My Skills
-
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Programming_Languages.gif?raw=true" width = 50px>  </picture> Programming languages
-
-<p align="center"> 
-  &emsp;
-  <!-- Java -->
-  <a href="https://www.java.com" target="_blank"> 
-    <img alt="Java" src="https://img.shields.io/badge/Java-%23007396.svg?style=plastic&logo=java&logoColor=white">
-  </a>
-  &emsp;
-  <!-- Python -->
-   <a href="https://www.python.org" target="_blank">
-    <img alt="Python" src="https://img.shields.io/badge/Python%20-%2314354C.svg?style=plastic&logo=python&logoColor=white">
-  </a>
-  &emsp; 
-  <!-- C++ -->
-  <a href="https://www.w3schools.com/cpp/" target="_blank"> 
-    <img alt="C++" src="https://img.shields.io/badge/C++%20-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white">
-  </a> 
-  &emsp;
-  <!-- C -->
-  <a href="https://www.cprogramming.com/" target="_blank"> 
-    <img alt="C" src="https://img.shields.io/badge/C%20-%232370ED.svg?style=plastic&logo=c&logoColor=white">
-  </a> 
-</p>
-
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Software_Tools.gif?raw=true" width = 50px>  </picture> Software, Databases & Tools
- 
+### Languages
 <p align="center">
-  &emsp;
-  <!-- Git -->
-  <a href="https://git-scm.com/" target="_blank"><img alt="Git" src="https://img.shields.io/badge/Git%20-%23F05033.svg?style=plastic&logo=git&logoColor=white"></a>
-  &emsp;
-  <!-- GitHub -->
-  <a href="https://github.com/" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-%23181717.svg?style=plastic&logo=github&logoColor=white"></a>
-  &emsp;
-  <!-- SQLite -->
-  <a href="https://www.sqlite.org/" target="_blank"><img alt="SQLite" src="https://img.shields.io/badge/SQLite-%2307405E.svg?style=plastic&logo=sqlite&logoColor=white"></a>
-  &emsp;
-  <!-- Stack Overflow -->
-  <a href="https://stackoverflow.com/" target="_blank"><img alt="Stack Overflow" src="https://img.shields.io/badge/-Stack%20Overflow-FE7A16?style=plastic&logo=stack-overflow&logoColor=white"></a>
+  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
+  &nbsp;
+  <img alt="C" src="https://img.shields.io/badge/C-2370ED?style=flat-square&logo=c&logoColor=white" />
+  &nbsp;
+  <img alt="Python" src="https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white" />
+  &nbsp;
+  <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
+  &nbsp;
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  &nbsp;
+  <img alt="SQL & Cypher" src="https://img.shields.io/badge/SQL_%26_Cypher-336791?style=flat-square&logo=databricks&logoColor=white" />
 </p>
 
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/IDEs.gif?raw=true" width = 50px>  </picture> IDEs & Editors
- 
+### Backend, Databases & Scientific Computing
 <p align="center">
-  &emsp;
-  <!-- IntelliJ IDEA -->
-  <a href="https://www.jetbrains.com/idea/" target="_blank"><img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ%20IDEA-000000.svg?style=plastic&logo=intellij-idea&logoColor=white"></a>
-  &emsp;
-  <!-- PyCharm -->
-  <a href="https://www.jetbrains.com/pycharm/" target="_blank"><img alt="PyCharm" src="https://img.shields.io/badge/PyCharm-000000.svg?style=plastic&logo=pycharm&logoColor=white"></a>
-  &emsp;
-  <!-- Visual Studio Code -->
-  <a href="https://code.visualstudio.com/" target="_blank"><img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=plastic&logo=visual-studio-code&logoColor=white"></a>
-  &emsp;
-  <!-- Eclipse -->
-  <a href="https://www.eclipse.org/" target="_blank"><img alt="Eclipse" src="https://img.shields.io/badge/Eclipse%20IDE-%232C2255.svg?&style=plastic&logo=eclipse-ide&logoColor=white" /></a>
-  &emsp;
-  <!-- CodeBlocks -->
-  <a href="https://www.codeblocks.org/" target="_blank"><img alt="CodeBlocks" src="https://img.shields.io/badge/Code::Blocks-228B22.svg?style=plastic&logo=codeblocks&logoColor=white"></a>
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  &nbsp;
+  <img alt="Oracle" src="https://img.shields.io/badge/Oracle_Database-F80000?style=flat-square&logo=oracle&logoColor=white" />
+  &nbsp;
+  <img alt="Neo4j" src="https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white" />
+  &nbsp;
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white" />
+  &nbsp;
+  <img alt="NumPy & Pandas" src="https://img.shields.io/badge/NumPy_%26_Pandas-013243?style=flat-square&logo=numpy&logoColor=white" />
+  &nbsp;
+  <img alt="PennyLane" src="https://img.shields.io/badge/PennyLane_QML-19B5FE?style=flat-square" />
 </p>
 
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/CP_PS.gif?raw=true" width = 50px>  </picture> Competitive Programming & Problem Solving
- 
+### Tools & Operating Systems
 <p align="center">
-  &emsp;
-  <!-- Codeforces -->
-  <img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-%231F8ACB.svg?style=plastic&logo=codeforces&logoColor=white" />
-  &emsp;
-  <!-- LeetCode -->
-  <img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=plastic&logo=leetcode&logoColor=black" />
-  &emsp;
-  <!-- CSES -->
-  <img alt="CSES" src="https://img.shields.io/badge/CSES-000000?style=plastic&logo=target&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" />
+  &nbsp;
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  &nbsp;
+  <img alt="Maven" src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" />
+  &nbsp;
+  <img alt="Linux" src="https://img.shields.io/badge/Ubuntu_Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+  &nbsp;
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
 </p>
+&nbsp;
 
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/OS.gif?raw=true" width = 50px>  </picture> Operating Systems
- 
+## 📂 Featured Repositories
+
+| Project | Domain & Focus | Core Stack |
+| :--- | :--- | :--- |
+| **[MeiMei App](https://github.com/AngelQuez06/meimei_app)** | Polyglot e-commerce & social gaming platform (ACID transactions + graph matchmaking) | `Python` `FastAPI` `Oracle` `Neo4j` |
+| **[Lorenz Phase Space](https://github.com/AngelQuez06/lorenz-phase-space)** | Parallel Monte Carlo simulation of 10,000 chaotic trajectories via RK4 integration | `C++` `OpenMP` `Python` `Matplotlib` |
+| **[Artemis II Cubic Splines](https://github.com/AngelQuez06/artemis-ii-cubic-splines)** | Parameterized natural cubic spline trajectory simulator with Gaussian elimination solver | `Python` `NumPy` `SciPy` `Plotly` |
+| **[Space Apps 2026: CLHM](https://github.com/AngelQuez06/space-apps-2026-clhm)** | Martian EVA route planner over Gale Crater using A* pathfinding, DEM/HiRISE & RAD models | `Python` `JavaScript` `GIS` `A*` |
+| **[Hybrid Quantum Acoustic Classifier](https://github.com/AngelQuez06/hybrid-quantum-acoustic-classifier)** | Variational Quantum Circuit (VQC) binary speech command classifier using MFCC features | `Python` `PennyLane` `Librosa` |
+| **[Pollito MeiMei](https://github.com/AngelQuez06/pollito_meimei)** | Multi-client TCP socket restaurant kiosk, kitchen monitor & admin system (7 design patterns) | `Java` `Swing` `SQLite` `TCP Sockets` |
+| **[CIBER-20](https://github.com/AngelQuez06/ciber-20)** | Custom 8-bit data / 20-bit address (1 MB RAM) microprocessor architecture simulated from scratch | `Logisim` `Digital Logic` `Architecture` |
+| **[Minesweeper CLI](https://github.com/AngelQuez06/minesweeper-cli)** | Terminal Minesweeper with dynamic memory management, flood-fill & real-time timer | `C++` `Algorithms` `CLI` |
+
+&nbsp;
+
+## 📊 GitHub Activity
+
 <p align="center">
-  &emsp;
-  <!-- Windows -->
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=plastic&logo=windows&logoColor=white" alt="Windows">
-  &emsp;
-  <!-- Ubuntu -->
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=plastic&logo=ubuntu&logoColor=white" alt="Ubuntu">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AngelQuez06&theme=tokyonight_duo" alt="GitHub Streak Stats" />
 </p>
 
----
-
-<p align = "center">
-  <a href="https://github.com/piyushsuthar/github-readme-quotes"> 
-    <img alt="Quote" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&animation=grow_out_in&quoteCategory=programming">
-  </a>
-</p>
-
-## <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width = 50px>  </picture> GitHub Stats
-
-### 🔥 Streak Stats
-<hr>  
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AngelQuez06&theme=tokyonight_duo" alt="Streak Stats" />
-</p>
-  
-### 📂 My Repositories
-<hr>
-<p align="center">
-  <!-- 1. Minesweeper CLI -->
-  <a href="https://github.com/AngelQuez06/minesweeper-cli" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/%F0%9F%92%A3%20Minesweeper%20CLI%20-%231a1b26?style=for-the-badge&logo=c%2B%2B&logoColor=%2300599c&labelColor=%2324283b" alt="Minesweeper CLI" height="40px"/>
-  </a>
-</p>
-
-<br><br>
-  
-## 🐍 A Snake Eating my Contributions Graph
-  
-<p align = "center">
-  <img src = "https://raw.githubusercontent.com/AngelQuez06/AngelQuez06/output/github-contribution-grid-snake.svg" alt = "Snake Game"/>
+  <img src="https://raw.githubusercontent.com/AngelQuez06/AngelQuez06/output/github-contribution-grid-snake.svg" alt="Contribution Graph" />
 </p>
