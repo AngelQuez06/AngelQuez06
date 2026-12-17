@@ -19,7 +19,7 @@
 - Undergraduate student in **Cybernetics and Computer Systems Engineering** at **Universidad La Salle** (Mexico City).
 - Focused on **backend systems architecture, polyglot persistence, numerical simulation, and algorithmic problem-solving**.
 - Competed in official **ICPC** Regional Contests representing Universidad La Salle and the **IEEExtreme** 24-Hour Global Programming Challenge.
-- Experienced building end-to-end systems—from low-level digital processor design (Logisim) and parallel C++/OpenMP solvers to multi-database web platforms (Oracle + Neo4j) and quantum-classical ML prototypes.
+- Experienced building end-to-end systems—from low-level digital processor design and parallel C++/OpenMP solvers to multi-database web platforms and quantum-classical ML prototypes.
 
 <br clear="right"/>
 
