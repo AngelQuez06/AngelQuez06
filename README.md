@@ -46,15 +46,13 @@
 
 ### Languages
 <p align="center">
-  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-  &nbsp;
   <img alt="C" src="https://img.shields.io/badge/C-2370ED?style=flat-square&logo=c&logoColor=white" />
+  &nbsp;
+  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
   &nbsp;
   <img alt="Python" src="https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white" />
   &nbsp;
   <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
-  &nbsp;
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
   &nbsp;
   <img alt="SQL & Cypher" src="https://img.shields.io/badge/SQL_%26_Cypher-336791?style=flat-square&logo=databricks&logoColor=white" />
 </p>
