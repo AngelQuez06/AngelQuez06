@@ -16,7 +16,7 @@
   <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="240px" alt="Developer Coding" />
 </picture>
 
-- Undergraduate student in **Cybernetics and Computer Systems Engineering** at **Universidad La Salle** (Mexico City).
+- Undergraduate student in **Cybernetics and Computer Systems Engineering** at **Universidad La Salle México**
 - Focused on **backend systems architecture, polyglot persistence, numerical simulation, and algorithmic problem-solving**.
 - Competed in official **ICPC** Regional Contests representing Universidad La Salle and the **IEEExtreme** 24-Hour Global Programming Challenge.
 - Experienced building end-to-end systems—from low-level digital processor design and parallel C++/OpenMP solvers to multi-database web platforms and quantum-classical ML prototypes.
