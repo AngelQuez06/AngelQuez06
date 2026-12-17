@@ -97,7 +97,8 @@
 | **[Hybrid Quantum Acoustic Classifier](https://github.com/AngelQuez06/hybrid-quantum-acoustic-classifier)** | Variational Quantum Circuit (VQC) binary speech command classifier using MFCC features | `Python` `PennyLane` `Librosa` |
 | **[Pollito MeiMei](https://github.com/AngelQuez06/pollito_meimei)** | Multi-client TCP socket restaurant kiosk, kitchen monitor & admin system (7 design patterns) | `Java` `Swing` `SQLite` `TCP Sockets` |
 | **[CIBER-20](https://github.com/AngelQuez06/ciber-20)** | Custom 8-bit data / 20-bit address (1 MB RAM) microprocessor architecture simulated from scratch | `Logisim` `Digital Logic` `Architecture` |
-| **[Minesweeper CLI](https://github.com/AngelQuez06/minesweeper-cli)** | Terminal Minesweeper with dynamic memory management, flood-fill & real-time timer | `C++` `Algorithms` `CLI` |
+| **[Minesweeper CLI](https://github.com/AngelQuez06/minesweeper-cli)** | Terminal Minesweeper with dynamic memory management, flood-fill & real-time timer | `C++` `CLI` |
+| **[Pi Convergence](https://github.com/AngelQuez06/pi-convergence)** | Stochastic Xorshift64 + Monte Carlo vs. quadratic-convergence Gauss-Legendre ($\pi$ precision benchmark) | `Python` `Numba` `mpmath` `Streamlit` |
 
 &nbsp;
 
